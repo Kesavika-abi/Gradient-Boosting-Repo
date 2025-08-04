@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flight Price Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Flight Ticket Price Prediction</h1>
+        <form action="/predict" method="post">
+            
+            <label>Airline</label>
+            <select name="Airline" required>
+                {% for airline in airlines %}
+                    <option value="{{ airline }}">{{ airline }}</option>
+                {% endfor %}
+            </select>
+
+            <label>Source</label>
+            <select name="Source" required>
+                {% for src in sources %}
+                    <option value="{{ src }}">{{ src }}</option>
+                {% endfor %}
+            </select>
+
+            <label>Destination</label>
+            <select name="Destination" required>
+                {% for dest in destinations %}
+                    <option value="{{ dest }}">{{ dest }}</option>
+                {% endfor %}
+            </select>
+
+            <label>Total Stops</label>
+            <select name="Total_Stops" required>
+                {% for stop in stops %}
+                    <option value="{{ stop }}">{{ stop }}</option>
+                {% endfor %}
+            </select>
+
+            <label>Distance (km)</label>
+            <input type="number" name="Distance_km" required>
+
+            <label>Journey Day</label>
+            <input type="number" name="Journey_Day" min="1" max="31" required>
+
+            <label>Journey Month</label>
+            <input type="number" name="Journey_Month" min="1" max="12" required>
+
+            <button type="submit">Predict Price</button>
+        </form>
+    </div>
+</body>
+</html>

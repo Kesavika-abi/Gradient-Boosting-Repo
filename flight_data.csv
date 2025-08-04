@@ -1,0 +1,31 @@
+﻿Airline,Date_of_Journey,Source,Destination,Total_Stops,Distance_km,Price
+Air India,10-08-2025,Delhi,Mumbai,1,1400,6500
+Indigo,12-08-2025,Mumbai,Bangalore,0,980,4200
+SpiceJet,15-08-2025,Delhi,Chennai,1,2100,8200
+GoAir,20-08-2025,Kolkata,Delhi,2,1500,5500
+Vistara,25-08-2025,Bangalore,Delhi,0,1750,9000
+Air India,28-08-2025,Chennai,Mumbai,1,1330,7200
+Indigo,30-08-2025,Mumbai,Delhi,0,1400,6700
+SpiceJet,02-09-2025,Delhi,Hyderabad,1,1570,7400
+GoAir,05-09-2025,Kolkata,Chennai,2,1650,5800
+Vistara,07-09-2025,Bangalore,Mumbai,0,980,4000
+Air India,10-09-2025,Delhi,Kolkata,1,1500,6200
+Indigo,12-09-2025,Chennai,Delhi,1,2100,8500
+SpiceJet,14-09-2025,Mumbai,Kolkata,1,2050,8100
+GoAir,16-09-2025,Delhi,Bangalore,0,1750,8900
+Vistara,18-09-2025,Hyderabad,Mumbai,0,710,3900
+Air India,20-09-2025,Bangalore,Kolkata,2,1900,7000
+Indigo,22-09-2025,Delhi,Mumbai,0,1400,6400
+SpiceJet,24-09-2025,Kolkata,Delhi,1,1500,6000
+GoAir,26-09-2025,Chennai,Bangalore,0,350,2500
+Vistara,28-09-2025,Delhi,Chennai,1,2100,8600
+Air India,01-10-2025,Mumbai,Delhi,0,1400,6600
+Indigo,03-10-2025,Hyderabad,Delhi,1,1570,7200
+SpiceJet,05-10-2025,Delhi,Mumbai,0,1400,6300
+GoAir,07-10-2025,Chennai,Hyderabad,0,620,3200
+Vistara,09-10-2025,Mumbai,Chennai,1,1330,7100
+Air India,11-10-2025,Kolkata,Delhi,1,1500,5900
+Indigo,13-10-2025,Bangalore,Delhi,0,1750,9100
+SpiceJet,15-10-2025,Delhi,Kolkata,1,1500,6100
+GoAir,17-10-2025,Mumbai,Bangalore,0,980,4100
+Vistara,19-10-2025,Chennai,Delhi,1,2100,8700
