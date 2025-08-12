@@ -64,7 +64,7 @@ Open in your browser:
 
 http://127.0.0.1:5000/
 
-###  Screenshots
+##  Screenshots
 ## Input Form
 
 ![input](input.png)
@@ -74,15 +74,15 @@ http://127.0.0.1:5000/
 ![result](result.png)
 
 ###  Use Cases
- Airline ticket pricing prediction
+ - Airline ticket pricing prediction
 
- Travel analytics platforms
+ - Travel analytics platforms
 
- Machine Learning regression demonstration
+ - Machine Learning regression demonstration
 
 ###  Future Enhancements
- Use a date picker instead of separate day/month fields
+ - Use a date picker instead of separate day/month fields
 
- Support for more cities and airlines
+ - Support for more cities and airlines
 
- Deploy online via Heroku, Render, or AWS
+ - Deploy online via Heroku, Render, or AWS
